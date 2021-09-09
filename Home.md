@@ -8,7 +8,7 @@ asset class and monetary system. I would say paradigm shift as blockchain has th
 touch every aspect of our lives from finance to art and gaming. This coming wave of digital transformation 
 will catch those not looking on  the inside while the rest, watching the swell build, will ride a tremendously profitable wave into the future.
 
-**What's all the hype?**
+## What's all the hype?
 
 Cryptocurrency is the next disruptive technology that has the potential to disintermediate the banking system. Also called Web 3, we can look at this technology as the next wave after Web 1 (Informational web) and Web 2 (Interactive and multi-party web). This next wave fully enables digital assets and transactions on the decentralized internet. 
 
